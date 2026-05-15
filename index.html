@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./images/favicon-32x32.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./game.css" />
+    <title>Frontend Mentor | Rock Paper Scissors Lizard Spock Game</title>
+  </head>
+  <body>
+    <header class="game-header">
+      <div class="game-items">
+        <img src="./images/logo-bonus.svg" alt="game" />
+      </div>
+      <div class="score-container">
+        <span>score</span>
+        <span id="score">12</span>
+      </div>
+    </header>
+    <main class="game">
+      <!-- <div class="pentagon">
+            <button class="icon-box icon-scissors">
+                <span class="game-icon">
+                    <img src="./images/icon-scissors.svg" alt="scissors">
+                </span>
+            </button>
+            <button class="icon-box icon-paper">
+                <span class="game-icon">
+                    <img src="./images/icon-paper.svg" alt="papper">
+                </span>
+            </button>
+            <button class="icon-box icon-rock">
+                <span class="game-icon">
+                    <img src="./images/icon-rock.svg" alt="rock">
+                </span>
+            </button>
+            <button class="icon-box icon-lizard">
+                <span class="game-icon">
+                    <img src="./images/icon-lizard.svg" alt="lizard">
+                </span>
+            </button>
+            <button class="icon-box icon-spock">
+                <span class="game-icon">
+                    <img src="./images/icon-spock.svg" alt="spock">
+                </span>
+            </button>
+        </div> -->
+      <!-- <div class="step2">
+            <div class="picked">
+                <button class="box2 icon-box icon-paper">
+                    <span class="game-icon">
+                        <img src="./images/icon-paper.svg" alt="papper">
+                    </span>
+                </button>
+                <span class="pick-text">you picked</span>
+            </div>
+
+            <div class="picked">
+                <div class="icon-placeholder"></div>
+                <span class="pick-text">house picked</span>
+            </div>
+        </div> -->
+      <!-- <div class="step2 step3">
+            <div class="picked">
+                <button class="box2 icon-box icon-paper">
+                    <span class="game-icon">
+                        <img src="./images/icon-paper.svg" alt="papper">
+                    </span>
+                </button>
+                <span class="pick-text">you picked</span>
+            </div>
+
+            <div class="picked">
+                <button class="box2 icon-box icon-paper">
+                    <span class="game-icon">
+                        <img src="./images/icon-paper.svg" alt="papper">
+                    </span>
+                </button>
+                <span class="pick-text">house picked</span>
+            </div>
+        </div> -->
+      <!-- <div class="step2 step4">
+        <div class="picked">
+          <div class="ripple">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <button class="box2 icon-box icon-paper">
+            <span class="game-icon">
+              <img src="./images/icon-paper.svg" alt="papper" />
+            </span>
+          </button>
+          <span class="pick-text">you picked</span>
+        </div>
+
+        <div class="picked">
+          <button class="box2 icon-box icon-paper">
+            <span class="game-icon">
+              <img src="./images/icon-paper.svg" alt="papper" />
+            </span>
+          </button>
+          <span class="pick-text">house picked</span>
+        </div>
+        <div class="message">
+          <span>you win</span>
+          <button class="play">play again</button>
+        </div>
+      </div> -->
+    </main>
+    <div class="modal-container">
+        <div class="rules">
+          <h2>rules</h2>
+          <div class="rules-container">
+            <img src="./images/image-rules-bonus.svg" alt="game rules">
+          </div>
+        </div>
+        <div class="modal-close">
+          <img src="./images/icon-close.svg" alt="close modal">
+        </div>
+    </div>
+    <footer class="game-foot"><button>rules</button></footer>
+    <script type="module" src="./templates.js"></script>
+    <script type="module" defer src="./game.js"></script>
+  </body>
+</html>
