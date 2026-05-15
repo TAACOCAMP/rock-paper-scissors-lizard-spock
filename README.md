@@ -44,7 +44,7 @@ Users should be able to:
 ## Links
 
 - Solution URL: [Frontend Mentor Solution](#)
-- Live Site URL: [Live Demo](#)
+- Live Site URL: [Live Demo](https://taacocamp.github.io/rock-paper-scissors-lizard-spock/)
 
 ---
 
